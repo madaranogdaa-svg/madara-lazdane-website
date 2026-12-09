@@ -9,10 +9,10 @@ window.SITE_CONFIG = {
 
   // Where contact / workshop / interest forms are sent.
   // Works with Formspree (https://formspree.io/f/xxxx), Basin, Getform, etc. — any endpoint accepting POST.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/moewarye",
 
   // Optional booking link for coaching (Calendly, Cal.com, TidyCal…). If empty, CTAs go to the contact form.
-  bookingUrl: "https://cal.com/lazdane-meetup",
+  bookingUrl: "https://cal.com/lazdane-meetup/30min",
 
   social: {
     linkedin: "",   // TODO

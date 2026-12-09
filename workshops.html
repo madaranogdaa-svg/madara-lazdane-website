@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261207e">
 </head>
 <body>
   <header class="site-header" data-component="header"></header>
@@ -34,7 +34,7 @@
           <li data-i18n="ws.h2">In person in Latvia or online</li>
           <li data-i18n="ws.h3">Shaped around your audience</li>
         </ul>
-        <div><a class="btn btn--primary" href="#enquire" data-i18n="ws.cta">Enquire about a workshop</a></div>
+        <div><a class="btn btn--primary" href="#enquire" data-i18n="ws.cta">Get an offer</a></div>
       </div>
     </section>
 
@@ -47,23 +47,6 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="container grid grid--split">
-        <div>
-          <p class="eyebrow" data-i18n="ws.formats.eyebrow">Formats</p>
-          <h2 data-i18n="ws.formats.title">From a keynote <em>to a working session.</em></h2>
-        </div>
-        <div>
-          <ul class="chips">
-            <li data-i18n="ws.chip2">Masterclasses</li>
-            <li data-i18n="ws.chip3">Talks</li>
-            <li data-i18n="ws.chip4">Team sessions</li>
-          </ul>
-          <p class="muted" data-i18n="ws.formats.text">Every session is shaped around your audience — a leadership team, employees in a specific industry, a women's community or a conference.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="section section--tight section--dark">
       <div class="container container--narrow">
         <div class="section-head">
@@ -73,7 +56,6 @@
       </div>
     </section>
 
-    <div data-render="about"></div>
 
     <section class="section section--paper2" id="enquire">
       <div class="container grid grid--split">
@@ -84,12 +66,14 @@
         </div>
         <form class="form" data-form="workshop" novalidate>
           <input type="hidden" name="form" value="workshop">
+          <input type="hidden" name="_subject" value="Jauns pasākuma pieteikums no mājaslapas">
           <div class="field"><label for="w-type" data-i18n="ws.f.type">I'm interested in</label>
             <select id="w-type" name="type">
               <option value="team" data-i18n="ws.f.o1">A session for my team or company</option>
               <option value="event" data-i18n="ws.f.o2">A talk or masterclass at an event</option>
-              <option value="linkedin" data-i18n="ws.f.o3">Practical LinkedIn masterclass</option>
+              <option value="linkedin" data-i18n="ws.f.o3">Practical LinkedIn training</option>
               <option value="time" data-i18n="ws.f.o4">Time-planning masterclass</option>
+              <option value="business" data-i18n="ws.f.o5">How to start your own business and build extra income streams</option>
             </select></div>
           <div class="grid grid--2" style="gap:var(--s-5)">
             <div class="field"><label for="w-name" data-i18n="f.name">Name</label><input id="w-name" name="name" autocomplete="name" required></div>
@@ -107,9 +91,9 @@
 
   <footer class="site-footer" data-component="footer"></footer>
 
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/lv.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/config.js?v=20261207e"></script>
+  <script src="assets/js/data.js?v=20261207e"></script>
+  <script src="assets/js/lv.js?v=20261207e"></script>
+  <script src="assets/js/main.js?v=20261207e"></script>
 </body>
 </html>

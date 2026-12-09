@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261207e">
 </head>
 <body>
   <header class="site-header" data-component="header"></header>
@@ -29,14 +29,14 @@
       <div class="split__body">
         <p class="eyebrow" data-i18n="coach.eyebrow">Coaching &amp; advisory</p>
         <h1 data-i18n="coach.title">Your career doesn't fit into <em>one box.</em></h1>
-        <p class="lead text-justify" data-i18n="coach.lead">I offer 1:1 consulting and mentoring for women who want a change in their career or to develop their service or product. And maybe to turn a hobby into an additional income stream — while keeping a healthy work-life balance.</p>
+        <p class="lead text-justify" data-i18n="coach.lead">I offer 1:1 mentoring for women who want to make a career change, bring a business idea to life or turn a hobby into an extra source of income. Together, we'll figure out your next steps, make your ideas happen and find a way to grow without sacrificing your personal life and free time.</p>
         <ul class="caps-list">
           <li data-i18n="coach.h1">Career direction &amp; personal brand</li>
           <li data-i18n="coach.h2">Product, service or side project</li>
           <li data-i18n="coach.h3">Time, energy &amp; money</li>
         </ul>
-        <div><a class="btn btn--primary" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.cta">Book a conversation</a></div>
-        <p class="btn-note" data-i18n="coach.note">Starts with a short intro conversation.</p>
+        <div><a class="btn btn--primary" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.cta">Book a call</a></div>
+        <p class="btn-note" data-i18n="coach.note">Starts with a short intro conversation</p>
       </div>
     </section>
 
@@ -44,7 +44,7 @@
       <div class="container about-block about-block--stretch">
         <figure class="media" style="--ratio:4/5"><img src="assets/img/madara-kustiba.jpg" alt="Madara ar datoru kustībā" width="1066" height="1600" style="object-position:40% 45%" loading="lazy" decoding="async"></figure>
         <div>
-          <h2 data-i18n="coach.sound.title">Does this sound familiar?</h2>
+          <h2 class="h2--oneline" data-i18n="coach.sound.title">Does this sound familiar?</h2>
           <ul class="voice-list">
             <li data-i18n="voice.1">I have an idea, but I don't know where to start.</li>
             <li data-i18n="voice.2">I have a full-time job and want to build something alongside it.</li>
@@ -53,7 +53,7 @@
             <li data-i18n="voice.5">I have a product or service idea and need structure.</li>
             <li data-i18n="voice.6">I know what I want to do, but I struggle to make time for it.</li>
             <li data-i18n="voice.7">I want to understand whether my idea makes financial sense and which support programmes I can apply to.</li>
-            <li><span data-i18n="voice.8">I want to use AI tools to automate my daily routine and optimise my work.</span>
+            <li><span data-i18n="voice.8">I want to use AI tools to automate my daily routine and work more efficiently.</span>
               <small class="voice-note" data-i18n="voice.8note">And trust me, it will save you not only time but money too. Work out what to outsource and what to hand over to AI.</small></li>
           </ul>        </div>
       </div>
@@ -62,7 +62,7 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="coach.areas.title">Six areas. <em class="h-line">Usually more than one at once.</em></h2>
+          <h2 data-i18n="coach.areas.title">Six areas. <em class="h-line">Usually, more than one at a time.</em></h2>
         </div>
         <div class="service-grid" data-render="services"></div>
       </div>
@@ -70,51 +70,35 @@
 
     <section class="section section--paper2">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="coach.formats.eyebrow">How we can work</p>
-          <h2 data-i18n="coach.formats.title">Pick the format <em>that fits where you are.</em></h2>
+        <div class="section-head section-head--wide">
+          <h2 class="h2--oneline" data-i18n="coach.formats.title">Pick the format <em>that fits where you are.</em></h2>
         </div>
         <div class="formats">
           <article class="format format--featured">
             <span class="format__kicker" data-i18n="coach.f1.k">Most chosen</span>
             <h3 data-i18n="coach.f1.t">1:1 Coaching</h3>
-            <p data-i18n="coach.f1.d">Structured sessions around one specific goal — a career move, a personal brand, a side project. We agree what "done" looks like before we start.</p>
-            <p><strong data-i18n="coach.f1.p">[Format &amp; price — to confirm]</strong></p>
-            <a class="btn btn--dark" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.book">Book a session</a>
+            <div class="format__text" data-i18n="coach.f1.d"><p>Structured sessions around one specific goal:</p><ul><li>a career move;</li><li>a personal brand;</li><li>a side project, etc.</li></ul><p>We agree what “done” looks like before we start.</p></div>
+            <p><strong data-i18n="coach.f1.p">€70 per session</strong></p>
+            <a class="btn btn--dark" href="https://cal.com/lazdane-meetup/60min" target="_blank" rel="noopener" data-i18n="coach.book">Book a session</a>
           </article>
           <article class="format">
             <span class="format__kicker" data-i18n="coach.f2.k">For existing projects</span>
             <h3 data-i18n="coach.f2.t">Advisory</h3>
-            <p class="muted" data-i18n="coach.f2.d">You already have the idea, product or project. You need someone to look at it with you, ask the uncomfortable questions and help you decide what's next.</p>
-            <p><strong data-i18n="coach.f2.p">[Format &amp; price — to confirm]</strong></p>
-            <a class="btn btn--ghost" href="contact.html?topic=advisory" data-i18n="coach.ask">Ask about advisory</a>
+            <p class="muted" data-i18n="coach.f2.d">You already have the idea, product or project. You need someone to look at it with you, give fact-based feedback and help you decide what's next.</p>
+            <p><strong data-i18n="coach.f2.p">€50 per session</strong></p>
+            <a class="btn btn--ghost" data-href="booking" href="contact.html?topic=advisory" data-i18n="coach.ask">Book a consultation</a>
           </article>
           <article class="format">
             <span class="format__kicker" data-i18n="coach.f3.k">Employed + building</span>
-            <h3 data-i18n="coach.f3.t">Career &amp; Creator Sessions</h3>
-            <p class="muted" data-i18n="coach.f3.d">For professionals holding a job and building something of their own — working out how both can grow without one eating the other.</p>
-            <p><strong data-i18n="coach.f3.p">[Format &amp; price — to confirm]</strong></p>
-            <a class="btn btn--ghost" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.book">Book a session</a>
+            <h3 data-i18n="coach.f3.t">Career Sessions</h3>
+            <p class="muted" data-i18n="coach.f3.d">For professionals holding a job and building something of their own — so that both inspire you rather than burn you out. LinkedIn profile audit and clean-up.</p>
+            <p><strong data-i18n="coach.f3.p">€70 per session</strong></p>
+            <a class="btn btn--ghost" href="https://cal.com/lazdane-meetup/60min" target="_blank" rel="noopener" data-i18n="coach.book">Book a session</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--dark">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="coach.how.eyebrow">How it works</p>
-          <h2 data-i18n="coach.how.title">Clarity, structure, <em>action.</em></h2>
-        </div>
-        <ol class="steps">
-          <li><span class="steps__label" data-i18n="coach.s1.l">First</span><h3 data-i18n="coach.s1.t">A short intro conversation</h3><p class="muted" data-i18n="coach.s1.d">We see what you're working on and whether I'm the right person for it.</p></li>
-          <li><span class="steps__label" data-i18n="coach.s2.l">Then</span><h3 data-i18n="coach.s2.t">A clear focus</h3><p class="muted" data-i18n="coach.s2.d">We name one goal and what progress on it would actually look like.</p></li>
-          <li><span class="steps__label" data-i18n="coach.s3.l">Between sessions</span><h3 data-i18n="coach.s3.t">Small, real steps</h3><p class="muted" data-i18n="coach.s3.d">You leave each session with something to do this week, sized to your actual life.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <div data-render="about"></div>
 
     <section class="section section--paper2">
       <div class="container">
@@ -128,7 +112,7 @@
       <div class="container cta-band__inner">
         <h2 data-i18n="coach.cta.title">Tell me what you're building. <em>We'll start there.</em></h2>
         <div class="btn-row">
-          <a class="btn btn--dark" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.cta">Book a conversation</a>
+          <a class="btn btn--dark" data-href="booking" href="contact.html?topic=coaching" data-i18n="coach.cta">Book a call</a>
           <a class="btn btn--ghost" href="journey.html" data-i18n="coach.cta.alt">Or start with the workbook</a>
         </div>
       </div>
@@ -137,9 +121,9 @@
 
   <footer class="site-footer" data-component="footer"></footer>
 
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/lv.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/config.js?v=20261207e"></script>
+  <script src="assets/js/data.js?v=20261207e"></script>
+  <script src="assets/js/lv.js?v=20261207e"></script>
+  <script src="assets/js/main.js?v=20261207e"></script>
 </body>
 </html>
