@@ -5,7 +5,7 @@
 window.SITE_CONFIG = {
   name: "Madara Lazdāne",
   email: "madaralazdane.coach@gmail.com",
-  url: "https://www.example.com",        // TODO: final domain (also update sitemap.xml + og:url)
+  url: "https://madaralazdane.com",
 
   // Where contact / workshop / interest forms are sent.
   // Works with Formspree (https://formspree.io/f/xxxx), Basin, Getform, etc. — any endpoint accepting POST.
