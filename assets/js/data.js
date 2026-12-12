@@ -57,8 +57,8 @@ window.SITE_DATA = {
           },
           preview: null,          // the page scans are in Latvian
           editions: [
-            { code: "print", label: { en: "Printed (matte or glossy) — €30" }, price: 30, note: { en: "+ €3 delivery to a parcel locker" }, checkoutUrl: "" },   // TODO: Stripe link for the English printed book
-            { code: "digital", label: { en: "Digital (PDF) — €20" }, price: 20, note: { en: "sent to your email" }, checkoutUrl: "" }                          // TODO: Stripe link for the English PDF
+            { code: "print", label: { en: "Printed (matte or glossy) — €30" }, price: 30, note: { en: "+ €3 delivery to a parcel locker" }, checkoutUrl: "https://buy.stripe.com/9B69AVgs20sEdRb6U8a3u06" },   // Stripe: EN printed 30 € + piegāde 3 €
+            { code: "digital", label: { en: "Digital (PDF) — €20" }, price: 20, note: { en: "sent to your email" }, checkoutUrl: "https://buy.stripe.com/28EfZj6Rsfny28tdiwa3u05" }   // Stripe: EN PDF 20 €
           ]
         }
       },
@@ -191,7 +191,7 @@ window.SITE_DATA = {
       priceNote: { en: "+ €3 delivery to a parcel locker in Latvia", lv: "+ 3 € piegāde uz pakomātu Latvijā" },
       editions: [
         { code: "lv", label: { en: "Latvian", lv: "Latviešu valodā" }, checkoutUrl: "https://buy.stripe.com/14A9AVejU5MY6oJ3HWa3u00" },   // Stripe: kartītes 25 € + piegāde 3 €
-        { code: "en", label: { en: "English", lv: "Angļu valodā" }, checkoutUrl: "" }     // TODO: checkout link
+        { code: "en", label: { en: "English", lv: "Angļu valodā" }, checkoutUrl: "https://buy.stripe.com/5kQ9AVfnY3EQ6oJ92ga3u03" }   // Stripe: Gentle Self Talk EN 25 € + piegāde 3 €
       ],
       kicker: { en: "Growth cards", lv: "Izaugsmes spēle" },
       name: { en: "Gentle <em>Self Talk</em>", lv: "Saruna ar <em>Sevi</em>" },
@@ -201,7 +201,7 @@ window.SITE_DATA = {
         lv: "Pašizziņas un izaugsmes spēle, kas palīdz sakārtot domas, rast iekšējo līdzsvaru un spert soļus pārmaiņu virzienā."
       },
       highlights: [
-        { en: "39 conversation cards · 8 areas of life", lv: "39 sarunu kartītes · 8 dzīves jomas" },
+        { en: "39 cards · 109 questions · 8 areas of life", lv: "39 kartītes · 109 jautājumi · 8 dzīves jomas" },
         { en: "Also available in English", lv: "Pieejama arī angļu valodā" }
       ],
       ctaLabel: { en: "Place an order", lv: "Veikt pasūtījumu" },
@@ -295,7 +295,8 @@ window.SITE_DATA = {
         ]
       },
       includes: [
-        { en: "39 conversation cards (95.25 × 119 mm)", lv: "39 sarunu kartītes (95,25 × 119 mm)" }
+        { en: "39 conversation cards (95.25 × 119 mm) with 109 reflection questions", lv: "39 sarunu kartītes (95,25 × 119 mm) ar 109 jautājumiem pārdomām" },
+        { en: "A natural linen pouch for safekeeping or gifting", lv: "Dabīgs lina maisiņš glabāšanai vai dāvināšanai" }
       ],
       details: [
         { en: "Minimalist, aesthetic design", lv: "Minimālistisks, estētisks dizains" },
