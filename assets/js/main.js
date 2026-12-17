@@ -38,9 +38,10 @@
       originals.set("title", document.title);
       originals.set("desc", document.querySelector('meta[name="description"]')?.content || "");
     }
-    document.title = lang === "lv" && meta ? meta.title : originals.get("title");
+    const metaEn = LV.metaEn && LV.metaEn[page];   // the HTML <head> is in Latvian; EN texts live in lv.js
+    document.title = lang === "lv" ? (meta ? meta.title : originals.get("title")) : (metaEn ? metaEn.title : originals.get("title"));
     const d = document.querySelector('meta[name="description"]');
-    if (d) d.content = lang === "lv" && meta ? meta.description : originals.get("desc");
+    if (d) d.content = lang === "lv" ? (meta ? meta.description : originals.get("desc")) : (metaEn ? metaEn.description : originals.get("desc"));
   }
 
   function setLang(next) {
@@ -51,6 +52,9 @@
 
   /* ---------- Helpers ---------- */
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // Smaller WebP copies for phones (list in imgset.js). "half" = image fills half the screen on desktop.
+  const SIZES = { half: "(min-width: 800px) 50vw, 100vw", third: "(min-width: 800px) 33vw, 50vw" };
+  const srcset = (src, kind) => { const set = (window.IMGSET || {})[src]; return set ? ` srcset="${set}" sizes="${SIZES[kind || "half"]}"` : ""; };
   const pad = (n) => String(n).padStart(2, "0");
   const plain = (html) => html.replace(/<[^>]+>/g, "");
   const bookingHref = () => CFG.bookingUrl || "contact.html?topic=coaching";
@@ -157,7 +161,7 @@
   }
   function heroVisual(p, light) {
     const img = p.heroImage;
-    if (img && img.src) return `<figure class="media"><img src="${esc(img.src)}" alt="${esc(t(img.alt))}"${img.position ? ` style="object-position:${img.position}"` : ""} fetchpriority="high" decoding="async"></figure>`;
+    if (img && img.src) return `<figure class="media"><img src="${esc(img.src)}"${srcset(img.src)} alt="${esc(t(img.alt))}"${img.position ? ` style="object-position:${img.position}"` : ""} fetchpriority="high" decoding="async"></figure>`;
     return mockup(p, light);
   }
 
@@ -259,7 +263,7 @@
 
       ${p.areas ? `<section class="section">
         <div class="container about-block">
-          <figure class="media" style="--ratio:4/5"><img src="${esc(p.areas.image.src)}" alt="${esc(t(p.areas.image.alt))}" style="object-position:${p.areas.image.position || "50% 50%"}" loading="lazy" decoding="async"></figure>
+          <figure class="media" style="--ratio:4/5"><img src="${esc(p.areas.image.src)}"${srcset(p.areas.image.src)} alt="${esc(t(p.areas.image.alt))}" style="object-position:${p.areas.image.position || "50% 50%"}" loading="lazy" decoding="async"></figure>
           <div>
             <h2>${t(p.areas.title)}</h2>
             ${p.areas.lead ? `<p class="lead">${t(p.areas.lead)}</p>` : ""}
@@ -363,7 +367,7 @@ ${p.stepsTitle === false ? "" : `<div class="section-head">${p.stepsTitle ? "" :
       ${p.gallery ? `<section class="section section--paper2">
         <div class="container">
           <div class="section-head"><h2>${t(p.gallery.title)}</h2></div>
-          <div class="photo-grid">${p.gallery.images.map((g) => `<figure class="media"><img src="${esc(g.src)}" alt="${esc(t(g.alt))}"${g.position ? ` style="object-position:${g.position}"` : ""} loading="lazy" decoding="async"></figure>`).join("")}</div>
+          <div class="photo-grid">${p.gallery.images.map((g) => `<figure class="media"><img src="${esc(g.src)}"${srcset(g.src, "third")} alt="${esc(t(g.alt))}"${g.position ? ` style="object-position:${g.position}"` : ""} loading="lazy" decoding="async"></figure>`).join("")}</div>
         </div>
       </section>` : ""}
 
@@ -518,7 +522,7 @@ ${p.stepsTitle === false ? "" : `<div class="section-head">${p.stepsTitle ? "" :
   function aboutBlock() {
     return `<section class="section">
       <div class="container about-block">
-        <figure class="media" style="--ratio:4/5"><img src="assets/img/madara-rudens-smaids.jpg" alt="Madara Lazdāne" width="1066" height="1600" style="object-position:60% 30%" loading="lazy" decoding="async"></figure>
+        <figure class="media" style="--ratio:4/5"><img src="assets/img/madara-rudens-smaids.jpg"${srcset("assets/img/madara-rudens-smaids.jpg")} alt="Madara Lazdāne" width="1066" height="1600" style="object-position:60% 30%" loading="lazy" decoding="async"></figure>
         <div>
           <p class="eyebrow">${ui("aboutEyebrow", "Career &amp; growth mentor")}</p>
           <h2>${ui("aboutTitle", "Madara Lazdāne <em class=\"h1-sub\">I choose both, too…</em>")}</h2>

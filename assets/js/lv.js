@@ -27,7 +27,7 @@ window.LV_COPY = {
   "home.role": "Karjeras un izaugsmes mentore",
   "home.line": "Ja tu visu laiku esi aizņemts, tas vēl nenozīmē, ka Tu virzies uz priekšu. Reizēm labākais veids, kā sasniegt vairāk, ir vienkārši darīt mazāk, bet pareizās lietas.",
   "home.o1": "36 dienu ceļvedis “Viņai vienkārši ir vieglāka dzīve”",
-  "home.o2": "Metaforiskās kārtis “Saruna ar sevi”",
+  "home.o2": "Izaugsmes spēle “Saruna ar Sevi”",
   "home.o3": "Koučings un konsultācijas",
   "home.o4": "Klātienes pasākumi un meistarklases",
   "home.about": "Par mani",
@@ -187,12 +187,23 @@ window.LV_COPY = {
   /* ---------- Page titles + descriptions ---------- */
   meta: {
     home: { title: "Madara Lazdāne — karjeras un izaugsmes mentore", description: "Karjeras un izaugsmes mentorings, 36 dienu ceļvedis, izaugsmes spēle “Saruna ar Sevi” un meistarklases sievietēm, kuras līdzās pamatdarbam veido personīgo zīmolu, produktu vai papildu ienākumus." },
-    journey: { title: "Do It For Your Future Self — 36 dienu paškoučinga ceļojums | Madara Lazdāne", description: "Praktiska rokasgrāmata profesionālei un radošai sievietei: 36 dienas, 37 uzdevumi — mērķi, robežas, finanses, personīgais zīmols un laika plānošana." },
+    journey: { title: "36 dienu ceļvedis “Viņai vienkārši ir vieglāka dzīve” | Madara Lazdāne", description: "Praktiska rokasgrāmata profesionālei un radošai sievietei: 36 dienas, 37 uzdevumi — mērķi, robežas, finanses, personīgais zīmols un laika plānošana." },
     cards: { title: "Izaugsmes spēle “Saruna ar Sevi” | Madara Lazdāne", description: "Pašizziņas un izaugsmes spēle: 39 sarunu kartītes par 8 dzīves jomām, kas palīdz sakārtot domas, rast iekšējo līdzsvaru un spert soļus pārmaiņu virzienā." },
     coaching: { title: "Koučings un konsultācijas | Madara Lazdāne", description: "Karjeras koučings, personīgais zīmols un LinkedIn, produkta attīstība, blakusprojekta stratēģija un laika, enerģijas un naudas plānošana." },
     workshops: { title: "Darbnīcas un meistarklases | Madara Lazdāne", description: "Darbnīcas, meistarklases, uzstāšanās un komandu sesijas par personīgo zīmolu, LinkedIn un kaut kā sava veidošanu līdzās darbam." },
     about: { title: "Par mani | Madara Lazdāne", description: "Čau, es esmu Madara. Strādāju algotu darbu un vienlaikus veidoju savus projektus, rakstu, radu saturu un vadu karjeras koučinga sesijas." },
     contact: { title: "Kontakti | Madara Lazdāne", description: "Sazinies par koučingu, konsultācijām, darbnīcām vai 36 dienu ceļu." }
+  },
+
+  /* English page titles + descriptions (used when the site is switched to EN) */
+  metaEn: {
+    about: { title: "About Madara Lazdāne", description: "Career coach and creator who works a full-time job and builds her own projects alongside it — law, quality, sustainability, risk and real estate background." },
+    cards: { title: "Growth cards “Gentle Self Talk” | Madara Lazdāne", description: "Questions you would ask a coach. Now ask yourself. A deck of metaphorical cards for honest conversations with yourself about work and direction." },
+    coaching: { title: "Coaching & Advisory | Madara Lazdāne", description: "1:1 career coaching, personal brand and LinkedIn, product and service development, side project strategy and time, energy and money planning." },
+    contact: { title: "Contact | Madara Lazdāne", description: "Get in touch about coaching, advisory, workshops or the 36-Day Journey workbook." },
+    home: { title: "Madara Lazdāne — Career & growth mentor", description: "Career and growth mentoring, the 36-Day Journey workbook and workshops for women building a personal brand, product or side income alongside their main job." },
+    journey: { title: "Do It For Your Future Self — the 36-Day Journey | Madara Lazdāne", description: "A 36-day guided coaching workbook for women who want to move from thinking about an idea to taking consistent action — alongside a full-time job. English and Latvian editions." },
+    workshops: { title: "Workshops & Masterclasses | Madara Lazdāne", description: "Workshops, masterclasses, talks and team sessions on personal brand, LinkedIn, building something alongside your 9–5, and time, energy and money." }
   },
 
   /* ---------- UI strings used by components ---------- */

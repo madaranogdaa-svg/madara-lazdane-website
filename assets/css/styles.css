@@ -885,3 +885,18 @@ ul.legal-notes li::marker{color:var(--c-accent,#8c2f39)}
 .grid--split > div > h2.h2--choose{font-size:min(clamp(1.8rem,1.3rem + 1.6vw,2.6rem),7.4vw)}
 @media (min-width:800px){.grid--split > div > h2.h2--choose{font-size:min(clamp(1.8rem,1.3rem + 1.6vw,2.6rem),3vw)}}
 @media (min-width:1000px){.pairs li{padding-inline:var(--s-4)}.pairs em{white-space:nowrap}}
+
+/* ---- Audit fixes (Dec 2026) ---- */
+/* Spam trap: hidden from people, bots fill it in and Formspree drops the message */
+.hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+/* Reserve the header's space before JavaScript draws it, so the page does not jump */
+.site-header{min-height:calc(var(--header-h) + 1px)}
+/* "Most chosen" label: darker red for readable contrast on the peach card */
+.format--featured .format__kicker{color:var(--c-rose)}
+/* Phones: intro texts and journey steps left-aligned (narrow column = big word gaps when justified) */
+@media (max-width:559px){
+  .hub__line, .split__body > p.lead, .split__body > p:not([class]), .steps--4 li .muted p,
+  [data-page] main .lead, main .text-justify, .prose--justify p { text-align:left }
+  /* Workshop form: long option text fits the field on phones */
+  .field select{font-size:.9rem;padding-left:.75em;padding-right:2em;text-overflow:ellipsis}
+}
