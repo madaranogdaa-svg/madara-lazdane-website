@@ -900,3 +900,23 @@ ul.legal-notes li::marker{color:var(--c-accent,#8c2f39)}
   /* Workshop form: long option text fits the field on phones */
   .field select{font-size:.9rem;padding-left:.75em;padding-right:2em;text-overflow:ellipsis}
 }
+
+/* Cookie consent bar (Google Analytics loads only after "Piekrist") */
+.consent{position:fixed;left:var(--s-4,1rem);right:var(--s-4,1rem);bottom:var(--s-4,1rem);z-index:80;max-width:44rem;margin-inline:auto;background:#fff;color:var(--c-ink);border:1px solid var(--c-line);box-shadow:0 10px 30px rgba(43,21,25,.15);padding:var(--s-4,1rem) var(--s-5,1.5rem);display:flex;flex-wrap:wrap;gap:var(--s-3,.75rem) var(--s-5,1.5rem);align-items:center;font-size:var(--fs-sm,.875rem);animation:t-fade .3s ease}
+.consent__text{margin:0;flex:1 1 18rem;text-align:left!important;line-height:1.5}
+.consent__text a{color:var(--c-rose)}
+.consent__btns{display:flex;gap:var(--s-2,.5rem);flex:0 0 auto}
+.consent .btn{padding:.6em 1.2em;font-size:var(--fs-sm,.875rem)}
+@media (max-width:559px){.consent__btns{flex:1 1 100%}.consent__btns .btn{flex:1}}
+
+/* Coaching certificate */
+.cert{display:block;background:#fff;padding:var(--s-3,.75rem);border:1px solid var(--c-line);box-shadow:0 14px 34px rgba(43,21,25,.12);transform:rotate(-1.2deg);transition:transform .25s ease, box-shadow .25s ease}
+.cert:hover{transform:rotate(0);box-shadow:0 18px 40px rgba(43,21,25,.18)}
+.cert img{display:block;width:100%;height:auto}
+.cert-block{align-items:center}
+.cert__facts{list-style:none;padding:0;margin:var(--s-5,1.5rem) 0 0;display:grid;gap:var(--s-3,.75rem)}
+.cert__facts li{display:flex;flex-direction:column;padding-left:var(--s-4,1rem);border-left:3px solid var(--c-blush);text-align:left!important}
+.cert__facts strong{font-family:var(--f-serif,"Playfair Display",serif);font-size:var(--fs-lg,1.25rem);color:var(--c-rose);font-weight:500}
+.cert__facts span{font-size:var(--fs-sm,.875rem);color:var(--c-muted)}
+@media (min-width:860px){.cert-block{grid-template-columns:1fr 1fr}}
+.cert-block h2{font-size:clamp(1.7rem,1.2rem + 1.4vw,2.3rem)}

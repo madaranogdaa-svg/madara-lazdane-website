@@ -34,6 +34,12 @@ window.LV_COPY = {
   "home.contact": "Sazināties",
 
   /* ---------- Coaching ---------- */
+  "coach.cert.eyebrow": "Kvalifikācija",
+  "coach.cert.title": "Sertificēta koučinga speciāliste <em>profesionālā līmenī.</em>",
+  "coach.cert.p": "2025. gadā pabeidzu SYSTEM COACH APC programmu MetaCoach Coaching &amp; Training centrā un ieguvu Professional Coach APC sertifikātu, ko izsniedz Association of Professional Coaches.",
+  "coach.cert.f1": "apmācību stundas",
+  "coach.cert.f2": "Association of Professional Coaches · ICTA",
+  "coach.cert.f3": "sertifikāts Nr. 22-PCCR05-25",
   "coach.eyebrow": "Koučings un konsultācijas",
   "coach.title": "Tava karjera neietilpst <em>vienā kastītē.</em>",
   "coach.lead": "Individuāli konsultēju un mentorēju sievietes, kuras vēlas pārmaiņas karjerā, attīstīt savu pakalpojumu vai produktu. Un varbūt pārvērst hobiju papildu ienākumu avotā, saglabājot darba un dzīves līdzsvaru.",

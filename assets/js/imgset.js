@@ -28,12 +28,13 @@ window.IMGSET = {
  "assets/img/madara-gramata-darzs.jpg": "assets/img/madara-gramata-darzs-800.webp 800w",
  "assets/img/madara-gramata-lustra.jpg": "assets/img/madara-gramata-lustra-800.webp 800w",
  "assets/img/madara-gramata-rudens.jpg": "assets/img/madara-gramata-rudens-800.webp 800w",
- "assets/img/madara-gramata-sols.jpg": "assets/img/madara-gramata-sols-800.webp 800w",
+ "assets/img/madara-gramata-sols.jpg": "assets/img/madara-gramata-sols-800.webp 800w, assets/img/madara-gramata-sols-1400.webp 1333w",
  "assets/img/madara-gramata.jpg": "assets/img/madara-gramata-800.webp 800w, assets/img/madara-gramata-1400.webp 1333w",
  "assets/img/madara-kresls.webp": "assets/img/madara-kresls-800.webp 800w",
  "assets/img/madara-kustiba.jpg": "assets/img/madara-kustiba-800.webp 800w",
  "assets/img/madara-portrets.jpg": "assets/img/madara-portrets-800.webp 800w",
  "assets/img/madara-rudens-jaka.jpg": "assets/img/madara-rudens-jaka-800.webp 800w",
  "assets/img/madara-rudens-smaids.jpg": "assets/img/madara-rudens-smaids-800.webp 800w",
- "assets/img/madara-rudens-veste.jpg": "assets/img/madara-rudens-veste-800.webp 800w"
+ "assets/img/madara-rudens-veste.jpg": "assets/img/madara-rudens-veste-800.webp 800w",
+ "assets/img/sertifikats.jpg": "assets/img/sertifikats-800.webp 800w, assets/img/sertifikats-1400.webp 1400w"
 };
